@@ -1,0 +1,28 @@
+:root{
+    /* colors */
+    --white:hsl(0,0%,100%);
+    --grey-400:hsl(212,6%,44%);
+    --grey-500:hsl(234,12%,34%);
+    --cyan:hsl(180,62%,55%);
+    --blue:hsl(212,86%,64%);
+    --red:hsl(0,78%,62%);
+    --orange:hsl(34,97%,64%);
+    /* spacing */
+    --space-100:8px;
+    --space-200:16px;
+    --space-300:24px;
+    --space-400:32px;
+    --space-500:40px;
+    /* typography */
+    /* font size */
+    --text-size-1:36px;
+    --text-size-2:20px;
+    --text-size-3:15px;
+    --text-size-4:13px;
+    /* line height */
+    --text-lineHeight-1:140%;
+    --text-lineHeight-2:135%;
+    --text-lineHeight-3:160%;
+    /* letterspacing */
+    --text-letterSpacing:0.25px;
+}
