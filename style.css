@@ -1,3 +1,6 @@
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
 :root{
     /* colors */
     --white:hsl(0,0%,100%);
@@ -25,4 +28,75 @@
     --text-lineHeight-3:160%;
     /* letterspacing */
     --text-letterSpacing:0.25px;
+}
+
+    *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+main {
+    justify-items: center;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 72px;
+    max-width: 500px;
+    span{
+        padding-bottom:var(--space-200) ;
+    }
+}
+
+.grid-box {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+
+    /* change fr into px */
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 32px;
+}
+
+.card {
+    span{
+
+    }
+
+    h3{
+        font-size: var(--text-size-2);
+        line-height: var(--text-lineHeight-2);
+    }
+
+    p{
+        font-size: var(--text-size-4);
+        line-height: var(--text-lineHeight-3);
+    }
+
+    img{
+        padding-top: 32px;
+    }
+
+
+    box-shadow: 0px 14px 15px 0px var(--grey-400 );
+    border-radius:var(--space-100);
+    padding: var(--space-400);
+}
+
+
+
+@media (max-width:420px) {
+    
+}
+@media (max-width:770px) {
+    
 }
