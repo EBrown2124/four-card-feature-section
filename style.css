@@ -1,103 +1,205 @@
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-
-:root{
-    /* colors */
-    --white:hsl(0,0%,100%);
-    --grey-400:hsl(212,6%,44%);
-    --grey-500:hsl(234,12%,34%);
-    --cyan:hsl(180,62%,55%);
-    --blue:hsl(212,86%,64%);
-    --red:hsl(0,78%,62%);
-    --orange:hsl(34,97%,64%);
-    /* spacing */
-    --space-100:8px;
-    --space-200:16px;
-    --space-300:24px;
-    --space-400:32px;
-    --space-500:40px;
-    /* typography */
-    /* font size */
-    --text-size-1:36px;
-    --text-size-2:20px;
-    --text-size-3:15px;
-    --text-size-4:13px;
-    /* line height */
-    --text-lineHeight-1:140%;
-    --text-lineHeight-2:135%;
-    --text-lineHeight-3:160%;
-    /* letterspacing */
-    --text-letterSpacing:0.25px;
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
 }
 
-    *, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+:root {
+  /* colors */
+  --white: hsl(0, 0%, 100%);
+  --grey-400: hsl(212, 6%, 44%);
+  --grey-500: hsl(234, 12%, 34%);
+  --cyan: hsl(180, 62%, 55%);
+  --blue: hsl(212, 86%, 64%);
+  --red: hsl(0, 78%, 62%);
+  --orange: hsl(34, 97%, 64%);
+  /* spacing */
+  --space-100: 8px;
+  --space-200: 16px;
+  --space-300: 24px;
+  --space-400: 32px;
+  --space-500: 40px;
+  /* typography */
+  /* font size */
+  --text-size-1: 36px;
+  --text-size-2: 20px;
+  --text-size-3: 15px;
+  --text-size-4: 13px;
+  /* line height */
+  --text-lineHeight-1: 140%;
+  --text-lineHeight-2: 135%;
+  --text-lineHeight-3: 160%;
+  /* letterspacing */
+  --text-letterSpacing: 0.25px;
 }
 
-body{
-    font-family: "Poppins", sans-serif;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--white);
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 main {
-    justify-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
 }
 
-header{
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    margin-top: 100px;
-    margin-bottom: 72px;
-    max-width: 500px;
-    span{
-        padding-bottom:var(--space-200) ;
-    }
+header {
+  align-content: center;
+  text-align: center;
+  margin-bottom: 72px;
+  max-width: 500px;
+
+  h1 {
+    color: var(--grey-500);
+  }
+
+  p {
+    color: var(--grey-500);
+    font-size: var(--text-size-3);
+    line-height: var(--text-lineHeight-1);
+    letter-spacing: var(--text-letterSpacing);
+  }
+
+  .head-one {
+    font-weight: 100;
+    font-size: var(--text-size-1);
+    line-height: var(--text-lineHeight-1);
+    letter-spacing: var(--text-letterSpacing);
+  }
+  .head-two {
+    font-size: var(--text-size-1);
+    line-height: var(--text-lineHeight-1);
+    letter-spacing: var(--text-letterSpacing);
+    padding-bottom: var(--space-200);
+  }
 }
 
 .grid-box {
-    display: grid;
-    align-content: center;
-    justify-content: center;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "supervisor teamBuilder calculator"
+    "supervisor karma        calculator";
 
-    /* change fr into px */
-    grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: repeat(6, 1fr);
-    gap: 32px;
+  align-items: center;
+  gap: var(--space-400);
 }
 
 .card {
-    span{
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  box-shadow: 0px 10px 10px 0px color-mix(in srgb, var(--blue) 20%, transparent);
+  border-radius: var(--space-100);
+  padding: var(--space-400);
 
-    }
+  h3 {
+    font-size: var(--text-size-2);
+    line-height: var(--text-lineHeight-2);
+    color: var(--grey-500);
+    margin-bottom: 6px;
+  }
 
-    h3{
-        font-size: var(--text-size-2);
-        line-height: var(--text-lineHeight-2);
-    }
+  p {
+    width: 90%;
+    font-size: var(--text-size-4);
+    line-height: var(--text-lineHeight-3);
+    color: var(--grey-400);
+  }
 
-    p{
-        font-size: var(--text-size-4);
-        line-height: var(--text-lineHeight-3);
-    }
-
-    img{
-        padding-top: 32px;
-        /* test */
-    }
-
-
-    box-shadow: 0px 14px 15px 0px var(--grey-400 );
-    border-radius:var(--space-100);
-    padding: var(--space-400);
+  img {
+    width: 64px;
+    margin-top: 32px;
+    align-self: flex-end;
+  }
 }
 
-
-
-@media (max-width:420px) {
-    
+#supervisor-card {
+  grid-area: supervisor;
+  border-top: 0.4rem solid var(--cyan);
 }
-@media (max-width:770px) {
-    
+#teamBuilder-card {
+  grid-area: teamBuilder;
+  border-top: 0.4rem solid var(--red);
+}
+#karma-card {
+  grid-area: karma;
+  border-top: 0.4rem solid var(--orange);
+}
+#calculator-card {
+  grid-area: calculator;
+  border-top: 0.4rem solid var(--blue);
+}
+
+footer {
+  margin-top: var(--space-200);
+}
+
+@media (max-width: 1140px) {
+  .grid-box {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "teamBuilder teamBuilder"
+      "supervisor karma"
+      "calculator calculator";
+
+    justify-items: center;
+  }
+
+  .card {
+    width: calc(100% - 0.125rem);
+    max-width: 314px;
+
+    p {
+      max-width: 250px;
+    }
+  }
+
+  footer {
+    margin-bottom: 80px;
+  }
+}
+
+@media (max-width: 500px) {
+  header {
+    max-width: 315px;
+    width: calc(100% - 0.25rem);
+    margin-bottom: 30px;
+
+    .head-one,
+    .head-two {
+      font-size: var(--text-size-2);
+    }
+  }
+
+  .grid-box {
+    display: flex;
+    flex-direction: column;
+    margin: 0 var(--space-400);
+  }
+
+  footer {
+    margin-bottom: 45px;
+  }
 }
